@@ -161,14 +161,14 @@ nextButton.addEventListener("click", () => {
     current = nextIndex;
     updateSlideStyle(next);
 
+
     scrollSpeed = nextSlideScrollSpeed
 
     setTimeout(() => {
-        previous.classList.remove("active", "leaving");
-        previous.classList.add("entering");
+        previous.classList.remove("leaving");
         next.classList.remove("entering");
         animating = false;
-    }, 600);
+    }, 1200);
 });
 
 document.querySelectorAll(".comparison").forEach(container => {
